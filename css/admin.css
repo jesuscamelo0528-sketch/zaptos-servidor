@@ -1,0 +1,63 @@
+.admin-body{ background:var(--cream); }
+.admin-wrap{ padding:44px 28px 90px; }
+.admin-whoami{
+  font-size:0.78rem; color:var(--taupe);
+  letter-spacing:0.04em;
+  margin-right:6px;
+}
+.admin-blocked{
+  max-width:520px; margin:60px auto; text-align:center;
+  background:var(--sand); padding:40px 32px; border-radius:var(--radius);
+}
+.admin-feedback{
+  background:#e3ecd8; color:#3c5c22;
+  padding:10px 14px; border-radius:var(--radius);
+  font-size:0.85rem; margin-bottom:20px;
+}
+.admin-feedback.is-error{ background:#f4d9d3; color:#7a2e20; }
+
+.admin-card{
+  background:#fff; border:1px solid rgba(90,65,48,0.14);
+  border-radius:var(--radius);
+  padding:26px 26px 30px;
+  margin-bottom:30px;
+}
+.admin-card h3{
+  font-family:var(--font-display); color:var(--espresso);
+  font-size:1.3rem; margin:0 0 18px;
+}
+
+.admin-form, .admin-row__form{ display:flex; flex-direction:column; gap:14px; }
+.admin-form__row{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+@media (max-width:560px){ .admin-form__row{ grid-template-columns:1fr; } }
+
+.admin-form label, .admin-row__form label{
+  display:flex; flex-direction:column; gap:6px;
+  font-size:0.76rem; letter-spacing:0.05em; text-transform:uppercase;
+  color:var(--taupe);
+}
+.admin-form input, .admin-form textarea,
+.admin-row__form input, .admin-row__form textarea{
+  font-family:var(--font-body); font-size:0.95rem;
+  padding:10px 12px;
+  border:1px solid rgba(90,65,48,0.3);
+  border-radius:var(--radius);
+  background:#fff; color:var(--coffee);
+}
+
+.admin-list{ display:flex; flex-direction:column; gap:18px; }
+.admin-row{
+  display:grid; grid-template-columns:120px 1fr;
+  gap:20px;
+  padding:18px; border:1px solid rgba(90,65,48,0.14); border-radius:var(--radius);
+  background:var(--cream);
+}
+@media (max-width:640px){ .admin-row{ grid-template-columns:1fr; } }
+.admin-row__photo{
+  width:100%; aspect-ratio:1/1; overflow:hidden;
+  border-radius:var(--radius); background:var(--sand);
+}
+.admin-row__img{ width:100%; height:100%; object-fit:cover; }
+.admin-row__actions{ display:flex; gap:12px; flex-wrap:wrap; }
+.admin-row__delete{ border-color:#8a2e20; color:#8a2e20; }
+.admin-row__delete:hover{ background:#8a2e20; color:#fff; }

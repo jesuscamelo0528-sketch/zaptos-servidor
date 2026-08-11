@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Margarita Guevara — Calzado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a href="#top" class="brand-mark" aria-label="Margarita Guevara — inicio">
+      <img src="assets/logo-mark.png" alt="" class="brand-mark__icon">
+      <span class="brand-mark__name">Margarita Guevara</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#coleccion">Colección</a>
+      <a href="#historia">La casa</a>
+      <a href="#medida">A tu medida</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="admin.html" id="adminLink" class="account-link" hidden>Administrar</a>
+      <button class="account-link" id="accountOpen" type="button">Iniciar sesión</button>
+      <button class="account-link" id="logoutBtn" type="button" hidden>Salir</button>
+      <button class="cart-btn" id="cartOpen" aria-haspopup="dialog" aria-controls="cartDrawer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 6h2l1.6 10.4A2 2 0 0 0 8.58 18h8.84a2 2 0 0 0 1.98-1.6L21 8H6"/><circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero__motif" aria-hidden="true">
+    <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+      <use href="#mg-diamond"></use>
+    </svg>
+  </div>
+  <div class="wrap hero__inner">
+    <p class="eyebrow">Taller de calzado — hecho por encargo</p>
+    <h1 class="hero__title">Cada paso lleva<br><em>tu nombre</em>.</h1>
+    <p class="hero__sub">Zapatos diseñados y armados a mano en tonos tierra, para quien camina sin prisa pero con carácter. Colección permanente y piezas por encargo.</p>
+    <div class="hero__cta">
+      <a href="#coleccion" class="btn btn--gold">Ver la colección</a>
+      <a href="#medida" class="btn btn--ghost">Pedir a tu medida</a>
+    </div>
+  </div>
+</section>
+
+<!-- shared SVG symbol for the brand diamond motif -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mg-diamond" viewBox="0 0 200 180">
+    <path d="M100 8 L184 90 L146 90 L100 44 L54 90 L16 90 Z" fill="none" stroke="currentColor" stroke-width="10"/>
+    <path d="M100 172 L16 90 L54 90 L100 136 L146 90 L184 90 Z" fill="none" stroke="currentColor" stroke-width="10"/>
+    <path d="M100 60 L128 88 L100 116 L72 88 Z" fill="none" stroke="currentColor" stroke-width="10"/>
+  </symbol>
+</svg>
+
+<!-- ================= COLECCIÓN ================= -->
+<section class="collection" id="coleccion">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">La colección</p>
+      <h2>Lo que hay en la vitrina</h2>
+    </div>
+
+    <div class="filters" role="tablist" aria-label="Filtrar por categoría">
+      <button class="filter is-active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+      <button class="filter" data-filter="alpargatas" role="tab" aria-selected="false">Alpargatas</button>
+      <button class="filter" data-filter="Ref Caleb" role="tab" aria-selected="false">Ref Caleb</button>
+      <button class="filter" data-filter="Ref Carlota" role="tab" aria-selected="false">Ref Carlota</button>
+      <button class="filter" data-filter="Ref Emilio" role="tab" aria-selected="false">Ref Emilio</button>
+      <button class="filter" data-filter="Ref Ramón" role="tab" aria-selected="false">Ref Ramón</button>
+    <button class="filter" data-filter="alpargatas 2" role="tab" aria-selected="false">alpargatas 2</button>
+    <button class="filter" data-filter="mafalda" role="tab" aria-selected="false">mafalda</button>
+    <button class="filter" data-filter="sandalias planas" role="tab" aria-selected="false">Sandalias planas</button>
+    </div>
+
+    <div class="grid" id="productGrid"><!-- las tarjetas se generan por JS desde products.js --></div>
+  </div>
+</section>
+
+<!-- ================= HISTORIA ================= -->
+<section class="story" id="historia">
+  <div class="wrap story__inner">
+    <div class="story__art" aria-hidden="true">
+      <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg" class="story__diamond"><use href="#mg-diamond"></use></svg>
+    </div>
+    <div class="story__text">
+      <p class="eyebrow">La casa</p>
+      <h2>Curtido, hilo y tiempo.</h2>
+      <p>Margarita Guevara nació de un taller familiar: cuero curtido a mano, hormas propias y una paleta que no cambia con las temporadas, tonos crema, arena y chocolate que envejecen bien con el uso, igual que un par de zapatos bien hechos.</p>
+      <p>Cada línea se cose por encargo en lotes pequeños. Si no encuentras tu talla o el color exacto, escríbenos, es probable que ya lo estemos pensando.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= A TU MEDIDA ================= -->
+<section class="bespoke" id="medida">
+  <div class="wrap bespoke__inner">
+    <p class="eyebrow eyebrow--light">A tu medida</p>
+    <h2>¿No es tu talla ni tu color? Lo hacemos para ti.</h2>
+    <p class="bespoke__sub">Cuéntanos el modelo, el tono de la paleta y tu medida. Te respondemos con boceto y tiempo de entrega.</p>
+    <a id="bespokeLink" class="btn btn--gold" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  </div>
+</section>
+
+<!-- ================= CONTACTO / FOOTER ================= -->
+<footer class="site-footer" id="contacto">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <img src="assets/logo-mark.png" alt="" class="footer__mark">
+      <p>Margarita Guevara<br>Calzado hecho a mano</p>
+    </div>
+    <div class="footer__col">
+      <h3>Visítanos</h3>
+      <p>Bogotá, Colombia<br>Con cita previa</p>
+    </div>
+    <div class="footer__col">
+      <h3>Escríbenos</h3>
+      <p><a id="footerWhats" href="#" target="_blank" rel="noopener">WhatsApp</a><br>
+      <a href="mailto:hola@margaritaguevara.co">hola@margaritaguevara.co</a></p>
+    </div>
+    <div class="footer__col">
+      <h3>Horario</h3>
+      <p>Lun – Vie · 10:00 – 18:00<br>Sáb · 10:00 – 14:00</p>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>© <span id="year"></span> Margarita Guevara. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- ================= CUENTA (modal login/registro) ================= -->
+<div class="overlay" id="accountOverlay"></div>
+<div class="account-modal" id="accountModal" role="dialog" aria-modal="true" aria-label="Cuenta" aria-hidden="true">
+  <button class="account-modal__close" id="accountClose" aria-label="Cerrar">&times;</button>
+
+  <div class="account-tabs">
+    <button class="account-tab is-active" data-tab="login" type="button">Iniciar sesión</button>
+    <button class="account-tab" data-tab="register" type="button">Registrarme</button>
+  </div>
+
+  <p class="account-error" id="accountError" hidden></p>
+
+  <form id="loginForm" class="account-form">
+    <label>Correo
+      <input type="email" name="email" required autocomplete="email">
+    </label>
+    <label>Contraseña
+      <input type="password" name="password" required autocomplete="current-password">
+    </label>
+    <button type="submit" class="btn btn--gold btn--block">Entrar</button>
+  </form>
+
+  <form id="registerForm" class="account-form" hidden>
+    <label>Nombre
+      <input type="text" name="nombre" required autocomplete="name">
+    </label>
+    <label>Correo
+      <input type="email" name="email" required autocomplete="email">
+    </label>
+    <label>Contraseña
+      <input type="password" name="password" required minlength="6" autocomplete="new-password">
+    </label>
+    <label>Código de administrador <span class="account-optional">(opcional)</span>
+      <input type="text" name="codigoAdmin" autocomplete="off">
+    </label>
+    <button type="submit" class="btn btn--gold btn--block">Crear cuenta</button>
+  </form>
+</div>
+
+<!-- ================= CARRITO (drawer) ================= -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Carrito de compras" aria-hidden="true">
+  <div class="cart-drawer__head">
+    <h2>Tu selección</h2>
+    <button id="cartClose" aria-label="Cerrar carrito">&times;</button>
+  </div>
+  <div class="cart-drawer__items" id="cartItems">
+    <p class="cart-empty" id="cartEmpty">Aún no has agregado ningún par.</p>
+  </div>
+  <div class="cart-drawer__foot">
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">$0</strong>
+    </div>
+    <a href="#" id="checkoutBtn" class="btn btn--gold btn--block" target="_blank" rel="noopener">Confirmar por WhatsApp</a>
+    <p class="cart-note">Coordinamos pago y envío por chat.</p>
+  </div>
+</aside>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Administrar productos — Margarita Guevara</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-body">
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a href="index.html" class="brand-mark">
+      <img src="assets/logo-mark.png" alt="" class="brand-mark__icon">
+      <span class="brand-mark__name">Margarita Guevara</span>
+    </a>
+    <div class="header-actions">
+      <span class="admin-whoami" id="adminWhoami"></span>
+      <a href="index.html" class="account-link">Ver tienda</a>
+      <button class="account-link" id="adminLogout" type="button">Salir</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap admin-wrap">
+
+  <!-- Mensaje para quien no es admin -->
+  <div id="adminBlocked" class="admin-blocked" hidden>
+    <h2>Acceso solo para administradores</h2>
+    <p>Esta página es para gestionar los productos de la tienda. Inicia sesión con una cuenta de administrador.</p>
+    <a href="index.html" class="btn btn--gold">Volver a la tienda</a>
+  </div>
+
+  <div id="adminContent" hidden>
+    <div class="section-head">
+      <p class="eyebrow">Panel de administrador</p>
+      <h2>Gestionar productos</h2>
+    </div>
+
+    <p class="admin-feedback" id="adminFeedback" hidden></p>
+
+    <!-- ---- Formulario: agregar producto ---- -->
+    <section class="admin-card">
+      <h3>Agregar producto nuevo</h3>
+      <form id="createForm" class="admin-form">
+        <div class="admin-form__row">
+          <label>Nombre
+            <input type="text" name="name" required>
+          </label>
+          <label>Categoría
+            <input type="text" name="category" required placeholder="ej: alpargatas">
+          </label>
+        </div>
+        <div class="admin-form__row">
+          <label>Precio (COP)
+            <input type="number" name="price" min="0" step="1000" required>
+          </label>
+          <label>Foto
+            <input type="file" name="image" accept="image/*">
+          </label>
+        </div>
+        <label>Descripción
+          <textarea name="desc" rows="2"></textarea>
+        </label>
+        <button type="submit" class="btn btn--gold">Agregar producto</button>
+      </form>
+    </section>
+
+    <!-- ---- Listado / edición ---- -->
+    <section class="admin-card">
+      <h3>Productos en la tienda</h3>
+      <div id="productList" class="admin-list"><p>Cargando productos…</p></div>
+    </section>
+  </div>
+
+</main>
+
+<!-- plantilla de una fila editable -->
+<template id="productRowTemplate">
+  <article class="admin-row">
+    <div class="admin-row__photo">
+      <img class="admin-row__img" alt="">
+    </div>
+    <form class="admin-row__form">
+      <div class="admin-form__row">
+        <label>Nombre <input type="text" name="name"></label>
+        <label>Categoría <input type="text" name="category"></label>
+      </div>
+      <div class="admin-form__row">
+        <label>Precio (COP) <input type="number" name="price" min="0" step="1000"></label>
+        <label>Cambiar foto <input type="file" name="image" accept="image/*"></label>
+      </div>
+      <label>Descripción <textarea name="desc" rows="2"></textarea></label>
+      <div class="admin-row__actions">
+        <button type="submit" class="btn btn--ghost">Guardar cambios</button>
+        <button type="button" class="btn btn--ghost admin-row__delete">Eliminar</button>
+      </div>
+    </form>
+  </article>
+</template>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

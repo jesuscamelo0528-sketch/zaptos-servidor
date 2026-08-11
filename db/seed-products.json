@@ -1,0 +1,282 @@
+[
+  {
+    "id": "p9",
+    "name": "Alpargata Blanca",
+    "category": "alpargatas",
+    "price": 149000,
+    "img": "assets/productos/alpargata-blanca.jpg",
+    "desc": "Alpargata clásica en lona blanca, suela de yute trenzado."
+  },
+  {
+    "id": "p10",
+    "name": "Alpargata Beige",
+    "category": "alpargatas",
+    "price": 149000,
+    "img": "assets/productos/alpargata-beige.jpg",
+    "desc": "Alpargata en lona beige acanalada, suela de yute trenzado."
+  },
+  {
+    "id": "p11",
+    "name": "Alpargata Camel",
+    "category": "alpargatas",
+    "price": 149000,
+    "img": "assets/productos/alpargata-camel.jpg",
+    "desc": "Alpargata en gamuza camel, suela de yute trenzado."
+  },
+  {
+    "id": "p12",
+    "name": "Alpargata Negra",
+    "category": "alpargatas",
+    "price": 149000,
+    "img": "assets/productos/alpargata-negra.jpg",
+    "desc": "Alpargata en lona negra, suela de yute trenzado."
+  },
+  {
+    "id": "p13",
+    "name": "Alpargata Lila",
+    "category": "alpargatas",
+    "price": 149000,
+    "img": "assets/productos/alpargata-lila.jpg",
+    "desc": "Alpargata en lona lila, suela de yute trenzado."
+  },
+  {
+    "id": "p14",
+    "name": "Alpargata Denim Oscuro",
+    "category": "alpargatas",
+    "price": 157000,
+    "img": "assets/productos/alpargata-denim-oscuro.jpg",
+    "desc": "Alpargata en denim azul oscuro, suela de yute trenzado."
+  },
+  {
+    "id": "p15",
+    "name": "Alpargata Rosa",
+    "category": "alpargatas",
+    "price": 149000,
+    "img": "assets/productos/alpargata-rosa.jpg",
+    "desc": "Alpargata en lona rosa palo, suela de yute trenzado."
+  },
+  {
+    "id": "p16",
+    "name": "Alpargata Denim Medio",
+    "category": "alpargatas",
+    "price": 157000,
+    "img": "assets/productos/alpargata-denim-medio.jpg",
+    "desc": "Alpargata en denim azul medio, suela de yute trenzado."
+  },
+  {
+    "id": "p17",
+    "name": "Alpargata Denim Claro",
+    "category": "alpargatas",
+    "price": 157000,
+    "img": "assets/productos/alpargata-denim-claro.jpg",
+    "desc": "Alpargata en denim azul claro, suela de yute trenzado."
+  },
+  {
+    "id": "p18",
+    "name": "Alpargata Roja",
+    "category": "alpargatas",
+    "price": 149000,
+    "img": "assets/productos/alpargata-roja.jpg",
+    "desc": "Alpargata en lona roja, suela de yute trenzado."
+  },
+  {
+    "id": "p19",
+    "name": "Alpargata Gris",
+    "category": "alpargatas",
+    "price": 149000,
+    "img": "assets/productos/alpargata-gris.jpg",
+    "desc": "Alpargata en lona gris, suela de yute trenzado."
+  },
+  {
+    "id": "p20",
+    "name": "Alpargata Terracota",
+    "category": "alpargatas",
+    "price": 149000,
+    "img": "assets/productos/alpargata-terracota.jpg",
+    "desc": "Alpargata en lona terracota, suela de yute trenzado."
+  },
+  {
+    "id": "p21",
+    "name": "Alpargata Fucsia",
+    "category": "alpargatas",
+    "price": 149000,
+    "img": "assets/productos/alpargata-fucsia.png",
+    "desc": "Alpargata en lona fucsia, suela de yute trenzado."
+  },
+  {
+    "id": "p22",
+    "name": "Blusa Caleb — Burdeos",
+    "category": "Ref Caleb",
+    "price": 67000,
+    "img": "assets/productos/blusas/caleb-burdeos.jpg",
+    "desc": "Blusa oversize color burdeos, estampado bordado Caleb's Coffee."
+  },
+  {
+    "id": "p23",
+    "name": "Blusa Caleb — Chocolate",
+    "category": "Ref Caleb",
+    "price": 67000,
+    "img": "assets/productos/blusas/caleb-chocolate.jpg",
+    "desc": "Blusa oversize color chocolate, estampado bordado Caleb's Coffee."
+  },
+  {
+    "id": "p24",
+    "name": "Blusa Caleb — Mantequilla",
+    "category": "Ref Caleb",
+    "price": 67000,
+    "img": "assets/productos/blusas/caleb-mantequilla.jpg",
+    "desc": "Blusa oversize color mantequilla, estampado bordado Caleb's Coffee."
+  },
+  {
+    "id": "p25",
+    "name": "Blusa Caleb — Marfil",
+    "category": "Ref Caleb",
+    "price": 67000,
+    "img": "assets/productos/blusas/caleb-marfil.jpg",
+    "desc": "Blusa oversize color marfil, estampado bordado Caleb's Coffee."
+  },
+  {
+    "id": "p26",
+    "name": "Blusa Carlota — Burdeos",
+    "category": "Ref Carlota",
+    "price": 67000,
+    "img": "assets/productos/blusas/carlota-burdeos.jpg",
+    "desc": "Blusa oversize color burdeos, estampado osita con moño y bolso."
+  },
+  {
+    "id": "p27",
+    "name": "Blusa Carlota — Chocolate",
+    "category": "Ref Carlota",
+    "price": 67000,
+    "img": "assets/productos/blusas/carlota-chocolate.jpg",
+    "desc": "Blusa oversize color chocolate, estampado osita con moño y bolso."
+  },
+  {
+    "id": "p28",
+    "name": "Blusa Carlota — Mantequilla",
+    "category": "Ref Carlota",
+    "price": 67000,
+    "img": "assets/productos/blusas/carlota-mantequilla.jpg",
+    "desc": "Blusa oversize color mantequilla, estampado osita con moño y bolso."
+  },
+  {
+    "id": "p29",
+    "name": "Blusa Carlota — Marfil",
+    "category": "Ref Carlota",
+    "price": 67000,
+    "img": "assets/productos/blusas/carlota-marfil.jpg",
+    "desc": "Blusa oversize color marfil, estampado osita con moño y bolso."
+  },
+  {
+    "id": "p30",
+    "name": "Blusa Emilio — Burdeos",
+    "category": "Ref Emilio",
+    "price": 67000,
+    "img": "assets/productos/blusas/emilio-burdeos.jpg",
+    "desc": "Blusa oversize color burdeos, estampado osito con gafas y café."
+  },
+  {
+    "id": "p31",
+    "name": "Blusa Emilio — Chocolate",
+    "category": "Ref Emilio",
+    "price": 67000,
+    "img": "assets/productos/blusas/emilio-chocolate.jpg",
+    "desc": "Blusa oversize color chocolate, estampado osito con gafas y café."
+  },
+  {
+    "id": "p32",
+    "name": "Blusa Emilio — Mantequilla",
+    "category": "Ref Emilio",
+    "price": 67000,
+    "img": "assets/productos/blusas/emilio-mantequilla.jpg",
+    "desc": "Blusa oversize color mantequilla, estampado osito con gafas y café."
+  },
+  {
+    "id": "p33",
+    "name": "Blusa Emilio — Marfil",
+    "category": "Ref Emilio",
+    "price": 67000,
+    "img": "assets/productos/blusas/emilio-marfil.jpg",
+    "desc": "Blusa oversize color marfil, estampado osito con gafas y café."
+  },
+  {
+    "id": "p34",
+    "name": "Blusa Ramón — Burdeos",
+    "category": "Ref Ramón",
+    "price": 67000,
+    "img": "assets/productos/blusas/ramon-burdeos.jpg",
+    "desc": "Blusa oversize color burdeos, estampado osito gorro y botas."
+  },
+  {
+    "id": "p35",
+    "name": "Blusa Ramón — Chocolate",
+    "category": "Ref Ramón",
+    "price": 67000,
+    "img": "assets/productos/blusas/ramon-chocolate.jpg",
+    "desc": "Blusa oversize color chocolate, estampado osito gorro y botas."
+  },
+  {
+    "id": "p36",
+    "name": "Blusa Ramón — Mantequilla",
+    "category": "Ref Ramón",
+    "price": 67000,
+    "img": "assets/productos/blusas/ramon-mantequilla.jpg",
+    "desc": "Blusa oversize color mantequilla, estampado osito gorro y botas."
+  },
+  {
+    "id": "p37",
+    "name": "Blusa Ramón — Marfil",
+    "category": "Ref Ramón",
+    "price": 67000,
+    "img": "assets/productos/blusas/ramon-marfil.jpg",
+    "desc": "Blusa oversize color marfil, estampado osito gorro y botas."
+  },
+  {
+    "id": "p38",
+    "name": "Mafalda Caramelo",
+    "category": "mafalda",
+    "price": 179000,
+    "img": "assets/productos/mafalda/mafalda-caramelo.jpg",
+    "desc": "Baleta en fibra tejida caramelo, correa con hebilla y forro interior nude."
+  },
+  {
+    "id": "p39",
+    "name": "Mafalda Beige",
+    "category": "mafalda",
+    "price": 179000,
+    "img": "assets/productos/mafalda/mafalda-beige.jpg",
+    "desc": "Baleta en fibra tejida beige natural, correa con hebilla y forro interior nude."
+  },
+  {
+    "id": "p40",
+    "name": "Alpargata Rayas Crema",
+    "category": "alpargatas 2",
+    "price": 159000,
+    "img": "assets/productos/alpargatas2/alpargata2-crema-rayas.jpg",
+    "desc": "Alpargata en lona cruda con rayas pintadas a mano en camel y chocolate, suela de yute trenzado."
+  },
+  {
+    "id": "p41",
+    "name": "Sandalia Plana Blanca",
+    "category": "sandalias planas",
+    "price": 89000,
+    "img": "assets/productos/sandalias-planas/sandalia-plana-blanca.png",
+    "desc": "Sandalia plana tira en V, acabado charol blanco, plantilla color camel."
+  },
+  {
+    "id": "p42",
+    "name": "Sandalia Plana Negra",
+    "category": "sandalias planas",
+    "price": 89000,
+    "img": "assets/productos/sandalias-planas/sandalia-plana-negra.png",
+    "desc": "Sandalia plana tira en V, acabado charol negro, plantilla color camel."
+  },
+  {
+    "id": "p43",
+    "name": "Sandalia Plana Roja",
+    "category": "sandalias planas",
+    "price": 89000,
+    "img": "assets/productos/sandalias-planas/sandalia-plana-roja.png",
+    "desc": "Sandalia plana tira en V, acabado charol rojo, plantilla color camel."
+  }
+]
